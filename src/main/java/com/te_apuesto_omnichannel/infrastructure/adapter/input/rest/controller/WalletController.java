@@ -4,6 +4,7 @@ import com.te_apuesto_omnichannel.application.useCase.GetClientBalanceUseCase;
 import com.te_apuesto_omnichannel.domain.model.ClientBalance;
 import org.springframework.web.bind.annotation.*;
 
+//prueba para verificar cambios de ramificacion
 @RestController
 @RequestMapping("/wallet")
 public class WalletController {
