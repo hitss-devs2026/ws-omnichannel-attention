@@ -1,0 +1,14 @@
+spring:
+  datasource:
+    url: jdbc:oracle:thin:@//ilotlmdbdesa.intralot.com.pe:1521/DBPROV
+    username: C_HITSS_CLARO
+    password: tinkaPeru123$
+    driver-class-name: oracle.jdbc.OracleDriver
+  jpa:
+    database-platform: org.hibernate.dialect.OracleDialect
+    hibernate:
+      ddl-auto: none
+    show-sql: true
+
+server:
+  port: 8080
